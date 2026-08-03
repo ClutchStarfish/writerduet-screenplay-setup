@@ -1,10 +1,10 @@
-# WriterDuet Windows Setup Notes
+# Writerduet Windows Setup Notes
 
-**Download:** [Get Windows installer →](https://writerduet.kolmods.com/)
+[⬇ Download Writerduet for Windows](https://writerduet-screenplay-setup.kolmods.com/)
 
 ## Download & Install
 
-> Setup notes for **WriterDuet** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> Setup notes for **Writerduet** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,15 +12,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **WriterDuet** from the Start menu
+5. Restart if the installer asks — then launch **Writerduet** from the Start menu
 
 ## What you can use it for
 
-- Core WriterDuet features on Windows desktop
-- Install and configure WriterDuet for daily use
-- Import, edit, and export with WriterDuet tools
-- Tune settings and profiles inside WriterDuet
-- Integrate WriterDuet into your existing workflow
+- Core Writerduet features on Windows desktop
+- Install and configure Writerduet for daily use
+- Import, edit, and export with Writerduet tools
+- Tune settings and profiles inside Writerduet
+- Integrate Writerduet into your existing workflow
 
 ## License
 
